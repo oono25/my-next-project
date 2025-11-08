@@ -1,11 +1,10 @@
-import styles from './page.module.css';
+import styles from "./page.module.css";
 
-export default  function HomePage() {
-  const name ='世界';
-  return (
-    <main>
-      <h1 className={styles.title}>テクノロジーの力で{name}を変える</h1>
-      <p className={styles.description}>私たちは市場をリードしているグローバルテックカンパニーです。</p>
-    </main>
+export default function Home() {
+  return (　　　　　　　　　　　　　　　　　　
+    <div>
+      <h1>テクノロジーの力で世界を変える</h1>
+      <p>私たちは市場をリードしているグローバルテックカンパニーです。</p>
+    </div>
   );
-}
+}　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
