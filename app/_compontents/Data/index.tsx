@@ -1,7 +1,16 @@
-.data {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin: 0.8rem 0;
-    font-size: 1rem;
+import Image from 'next/image';
+import styles from './index.module.css';
+import { formatDate } from '@/app/_utils/formatDate';
+
+type Props = {
+  date: string;
+};
+
+export default function Date({ date }: Props) {
+  return (
+    <span className={styles.date}>
+      <Image src="/clock.svg" alt="" width={16} height={16} loading="eager" />
+      {formatDate(date)}
+    </span>
+  );
 }
