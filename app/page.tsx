@@ -2,6 +2,7 @@
 import styles from "./page.module.css";
 import Image from "next/image";
 
+import ButtonLink from "@/app/_components/ButtonLink";
 
 type News = {
   id: string;
@@ -9,12 +10,12 @@ type News = {
   category: {
     name: string;
   };
-  publishedAt: string;
+  publishedAt: string; 
   createdAt: string;
 };
 
-const data ={
-  contents:  News[] } ={
+const data: {
+  contents: News[] } = {
     contents: [
       {
         id: "1",
@@ -66,7 +67,10 @@ export default function Home() {
             </li>
           ))}
         </ul>
+        <div className={styles.buttonWrapper}>
+          <ButtonLink href="/news">ニュース一覧を見る</ButtonLink>
+        </div>
       </section>
     </>
   );
-}
+}  
